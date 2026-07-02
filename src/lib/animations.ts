@@ -112,7 +112,7 @@ export const floatAnimation = {
   transition: {
     duration: 4,
     repeat: Infinity,
-    ease: 'easeInOut',
+    ease: 'easeInOut' as const,
   },
 };
 
@@ -121,7 +121,7 @@ export const floatAnimationSlow = {
   transition: {
     duration: 6,
     repeat: Infinity,
-    ease: 'easeInOut',
+    ease: 'easeInOut' as const,
   },
 };
 
@@ -130,7 +130,7 @@ export const hoverLift = {
   y: -6,
   transition: {
     duration: 0.3,
-    ease: 'easeOut',
+    ease: 'easeOut' as const,
   },
 };
 

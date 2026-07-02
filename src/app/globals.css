@@ -1,26 +1,111 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* ==========================================
+   Theme Configuration - Tailwind CSS v4
+   Color palette, shadows, and design tokens
+   ========================================== */
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Colors */
+  --color-primary: #5B5FEF;
+  --color-primary-dark: #4A4ED4;
+  --color-primary-light: #8184F4;
+  --color-secondary: #8B5CF6;
+  --color-accent: #FFD54F;
+  --color-background: #EEF2F7;
+  --color-card: #F7F9FC;
+  --color-text: #1F2937;
+
+  /* Dark mode colors */
+  --color-dark-bg: #0F1024;
+  --color-dark-card: #181A35;
+
+  /* Neumorphism shadows - Light mode */
+  --shadow-neu-flat: 6px 6px 14px rgba(0, 0, 0, 0.07), -6px -6px 14px rgba(255, 255, 255, 0.9);
+  --shadow-neu-hover: 8px 8px 20px rgba(0, 0, 0, 0.09), -8px -8px 20px rgba(255, 255, 255, 0.95);
+  --shadow-neu-raised: 10px 10px 24px rgba(0, 0, 0, 0.08), -10px -10px 24px rgba(255, 255, 255, 0.9);
+  --shadow-neu-inset: inset 4px 4px 8px rgba(0, 0, 0, 0.06), inset -4px -4px 8px rgba(255, 255, 255, 0.8);
+
+  /* Neumorphism shadows - Dark mode */
+  --shadow-neu-flat-dark: 6px 6px 14px rgba(0, 0, 0, 0.35), -6px -6px 14px rgba(255, 255, 255, 0.03);
+  --shadow-neu-hover-dark: 8px 8px 20px rgba(0, 0, 0, 0.4), -8px -8px 20px rgba(255, 255, 255, 0.04);
+  --shadow-neu-raised-dark: 10px 10px 24px rgba(0, 0, 0, 0.4), -10px -10px 24px rgba(255, 255, 255, 0.04);
+
+  /* Font */
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ==========================================
+   Global Styles
+   ========================================== */
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Dark mode body */
+.dark body {
+  background-color: var(--color-dark-bg);
+  color: #E5E7EB;
+}
+
+/* ==========================================
+   Selection
+   ========================================== */
+
+::selection {
+  background-color: rgba(91, 95, 239, 0.2);
+  color: var(--color-primary);
+}
+
+.dark ::selection {
+  background-color: rgba(91, 95, 239, 0.4);
+  color: #E5E7EB;
+}
+
+/* ==========================================
+   Custom Scrollbar
+   ========================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(91, 95, 239, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(91, 95, 239, 0.5);
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: var(--color-dark-bg);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(91, 95, 239, 0.4);
+}
+
+/* ==========================================
+   Focus Styles
+   ========================================== */
+
+*:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 8px;
 }

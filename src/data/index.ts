@@ -3,8 +3,6 @@ import {
   Users,
   Briefcase,
   Home,
-  Sparkles,
-  Monitor,
   ShieldCheck,
   Award,
   UserCheck,
@@ -14,11 +12,13 @@ import {
   MessageCircle,
   CalendarDays,
   Video,
-  HandHeart,
-  Instagram,
-  Facebook,
-  Twitter,
+  HeartHandshake,
+  Globe,
+  MessageSquare,
+  AtSign,
   Mail,
+  Building2,
+  TrendingUp,
 } from 'lucide-react';
 import type {
   NavItem,
@@ -26,7 +26,6 @@ import type {
   Advantage,
   Statistic,
   ProcessStep,
-  Testimonial,
   FAQItem,
   SocialLink,
 } from '@/types';
@@ -39,7 +38,6 @@ export const navItems: NavItem[] = [
   { label: 'Tentang', href: '#tentang' },
   { label: 'Layanan', href: '#layanan' },
   { label: 'Keunggulan', href: '#keunggulan' },
-  { label: 'Testimoni', href: '#testimoni' },
   { label: 'FAQ', href: '#faq' },
   { label: 'Kontak', href: '#kontak' },
 ];
@@ -52,37 +50,37 @@ export const services: Service[] = [
     icon: Heart,
     title: 'Konsultasi Pribadi',
     description:
-      'Sesi konsultasi one-on-one untuk membantu Anda menemukan ketenangan batin, mengatasi kecemasan, dan menemukan arah hidup yang lebih jelas.',
+      'Sesi konsultasi one-on-one untuk membantu Anda mengenali potensi diri, mengatasi tantangan pribadi, dan merancang masa depan yang lebih baik.',
   },
   {
     icon: Users,
     title: 'Konsultasi Hubungan',
     description:
-      'Bimbingan spiritual untuk memperbaiki dan memperkuat hubungan Anda dengan pasangan, keluarga, maupun orang terdekat.',
+      'Bimbingan profesional untuk membangun dan memperkuat hubungan dengan pasangan, keluarga, maupun rekan kerja secara harmonis.',
   },
   {
     icon: Briefcase,
     title: 'Konsultasi Karier',
     description:
-      'Temukan keselarasan antara panggilan jiwa dan jalur karier Anda. Kami bantu Anda mengambil keputusan besar dengan penuh keyakinan.',
+      'Rencanakan jalur karier Anda dengan strategi yang tepat. Dapatkan panduan dalam pengambilan keputusan dan pengembangan profesional.',
   },
   {
     icon: Home,
     title: 'Konsultasi Keluarga',
     description:
-      'Harmonisasi kehidupan keluarga melalui pendekatan spiritual yang penuh kasih, pengertian, dan kebijaksanaan.',
+      'Ciptakan keharmonisan rumah tangga melalui pendekatan komunikasi efektif, manajemen konflik, dan penguatan ikatan keluarga.',
   },
   {
-    icon: Sparkles,
-    title: 'Pendampingan Spiritual',
+    icon: Building2,
+    title: 'Konsultasi Bisnis',
     description:
-      'Program pendampingan jangka panjang untuk pertumbuhan spiritual berkelanjutan dan transformasi hidup yang bermakna.',
+      'Solusi strategis untuk pengembangan bisnis Anda — dari perencanaan, inovasi, hingga peningkatan kinerja dan pertumbuhan berkelanjutan.',
   },
   {
-    icon: Monitor,
-    title: 'Sesi Online',
+    icon: TrendingUp,
+    title: 'Pengembangan Diri',
     description:
-      'Konsultasi dari mana saja melalui video call. Nyaman, fleksibel, dan tetap efektif seperti sesi tatap muka.',
+      'Tingkatkan kualitas diri melalui program pengembangan potensi, manajemen waktu, kecerdasan emosional, dan pencapaian tujuan hidup.',
   },
 ];
 
@@ -100,7 +98,7 @@ export const advantages: Advantage[] = [
     icon: Award,
     title: 'Berpengalaman',
     description:
-      'Didukung oleh konsultan berpengalaman lebih dari 5 tahun di bidang konsultasi spiritual.',
+      'Didukung oleh konsultan berpengalaman lebih dari 5 tahun di bidang konsultasi profesional.',
   },
   {
     icon: UserCheck,
@@ -164,57 +162,11 @@ export const processSteps: ProcessStep[] = [
     step: 3,
   },
   {
-    icon: HandHeart,
+    icon: HeartHandshake,
     title: 'Pendampingan',
     description:
-      'Dapatkan pendampingan berkelanjutan untuk mendukung perjalanan spiritual Anda.',
+      'Dapatkan pendampingan berkelanjutan untuk mendukung perjalanan pengembangan diri Anda.',
     step: 4,
-  },
-];
-
-// ==========================================
-// Testimonials
-// ==========================================
-export const testimonials: Testimonial[] = [
-  {
-    name: 'Rina Kartika',
-    profession: 'Pengusaha',
-    rating: 5,
-    comment:
-      'Saya merasakan perubahan besar setelah beberapa sesi konsultasi. Konsultan sangat memahami kondisi saya dan memberikan bimbingan yang tepat. Hidup saya terasa lebih tenang dan terarah.',
-    avatar: 'RK',
-  },
-  {
-    name: 'Ahmad Fauzi',
-    profession: 'Dosen',
-    rating: 5,
-    comment:
-      'Pendekatan spiritual yang diberikan sangat berbeda dan menyentuh. Saya merasa didengar dan dipahami. Sangat merekomendasikan untuk siapa saja yang sedang mencari ketenangan.',
-    avatar: 'AF',
-  },
-  {
-    name: 'Sinta Dewi',
-    profession: 'Ibu Rumah Tangga',
-    rating: 5,
-    comment:
-      'Konsultasi ini membantu saya memahami diri sendiri lebih baik. Hubungan dengan keluarga membaik drastis. Terima kasih atas bimbingannya yang penuh empati.',
-    avatar: 'SD',
-  },
-  {
-    name: 'Budi Prasetyo',
-    profession: 'Manager IT',
-    rating: 5,
-    comment:
-      'Awalnya skeptis, tapi setelah mencoba sesi pertama, saya langsung merasakan dampak positifnya. Tekanan kerja yang saya rasakan menjadi jauh lebih ringan.',
-    avatar: 'BP',
-  },
-  {
-    name: 'Maya Anggraini',
-    profession: 'Desainer Grafis',
-    rating: 5,
-    comment:
-      'Sesi online-nya sangat nyaman dan profesional. Saya bisa berkonsultasi dari rumah tanpa merasa canggung. Kualitasnya sama seperti tatap muka langsung.',
-    avatar: 'MA',
   },
 ];
 
@@ -245,7 +197,7 @@ export const faqItems: FAQItem[] = [
   {
     question: 'Apakah ada program pendampingan jangka panjang?',
     answer:
-      'Ya, kami menawarkan program pendampingan spiritual jangka panjang yang dirancang khusus untuk mendukung pertumbuhan dan transformasi hidup Anda secara berkelanjutan. Program ini mencakup sesi rutin dan evaluasi berkala.',
+      'Ya, kami menawarkan program pendampingan jangka panjang yang dirancang khusus untuk mendukung pertumbuhan dan pengembangan diri Anda secara berkelanjutan. Program ini mencakup sesi rutin dan evaluasi berkala.',
   },
   {
     question: 'Berapa biaya konsultasi?',
@@ -258,8 +210,8 @@ export const faqItems: FAQItem[] = [
 // Social Links
 // ==========================================
 export const socialLinks: SocialLink[] = [
-  { icon: Instagram, href: '#', label: 'Instagram' },
-  { icon: Facebook, href: '#', label: 'Facebook' },
-  { icon: Twitter, href: '#', label: 'Twitter' },
-  { icon: Mail, href: 'mailto:info@konsultanspiritual.com', label: 'Email' },
+  { icon: Globe, href: '#', label: 'Website' },
+  { icon: MessageSquare, href: '#', label: 'WhatsApp' },
+  { icon: AtSign, href: '#', label: 'Threads' },
+  { icon: Mail, href: 'mailto:info@vkonsultan.com', label: 'Email' },
 ];
